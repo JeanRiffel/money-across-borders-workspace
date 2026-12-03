@@ -4,9 +4,9 @@ Customers can assign a name to their wallets, so they can identify and distingui
 
 | | |
 |---|---|
-| **Status** | Implementation in progress; NW-01, NW-02 and NW-12 Done. |
+| **Status** | Implementation in progress; NW-01, NW-02 and NW-12 Done, NW-09 in VERIFY. |
 | **Repositories** | `money-across-borders` (backend), `money-across-borders-web` (frontend) |
-| **Last updated** | 2026-10-15 |
+| **Last updated** | 2026-12-03 |
 
 ## Stages
 
@@ -14,7 +14,7 @@ Customers can assign a name to their wallets, so they can identify and distingui
 |---|---|---|
 | 1. Discovery | [brief](01-discovery/brief.md) · [report](01-discovery/report.md) | Done |
 | 2. Specifications | [brief](02-specs/brief.md) · [specifications](02-specs/specifications.md) | Approved (2026-10-14) |
-| 3. Tasks | [tasks](03-tasks/README.md) | 12 tasks (NW-01–NW-12; NW-12 added 2026-10-15 for Q13); NW-01 Done (VERIFY passed 2026-10-15), NW-02 Done |
+| 3. Tasks | [tasks](03-tasks/README.md) | 12 tasks (NW-01–NW-12; NW-12 added 2026-10-15 for Q13); NW-01 Done (VERIFY passed 2026-10-15), NW-02 Done, NW-12 Done (VERIFY passed 2026-10-18), NW-09 in VERIFY |
 
 ## Specifications at a glance
 

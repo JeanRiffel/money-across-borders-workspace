@@ -19,7 +19,7 @@
 | [NW-06](NW-06-list-wallets-endpoint.md) | `GET /wallets` | F3 | Backend | NW-04, NW-05 | Yes | Not started |
 | [NW-07](NW-07-metrics-route-label.md) | Metrics route-label normalization | T2 | Backend | – | Yes | Not started |
 | [NW-08](NW-08-idempotency-fingerprint.md) | Reject a reused Idempotency-Key with a different body | T3 | Backend | – | Yes | Not started |
-| [NW-09](NW-09-frontend-test-harness.md) | Frontend test harness | T5 | Frontend | – | **No** (tooling) | Not started |
+| [NW-09](NW-09-frontend-test-harness.md) | Frontend test harness | T5 | Frontend | – | **No** (tooling) | VERIFY |
 | [NW-10](NW-10-open-wallet-form-name.md) | Name field in the Open Wallet form, own account only | F2, T1 | Frontend | NW-03, NW-05, NW-09 | Yes | Not started |
 | [NW-11](NW-11-wallet-list-page.md) | Wallet list page | F3 | Frontend | NW-06, NW-09 | Yes | Not started |
 | [NW-12](NW-12-wallet-name-nfc.md) | `WalletName` normalizes to NFC (added 2026-10-15, Q13) | F1 | Backend | NW-02 | Yes | Done |
